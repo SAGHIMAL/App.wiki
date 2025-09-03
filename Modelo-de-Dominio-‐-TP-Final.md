@@ -1,4 +1,5 @@
-![Imagen final del Diagrama de Clases](<img width="2372" height="1624" alt="image" src="https://github.com/user-attachments/assets/61fc812d-b697-4514-835b-2d133f9340df" />)
+![Imagen final del Diagrama de Clases](https://github.com/user-attachments/assets/cfd7488a-d17f-43f7-becb-596690248eca)
+
 Usuario — Entity-Aggregate Root
 -Modela la cuenta de una persona (nombreUsuario, mail)
 Tiene identidad estable (UsuarioId), cambia en el tiempo (foto, contraseña).
